@@ -1,0 +1,3 @@
+### Taic, the Eyes Of His
+
+Taic is the slender, androgynous Changeling that serves as Ronof Melehk's advisor and a spy for the Black Hand of Bane. They are the first documented "Soulbound Artificer," wielding the unique ability to channel souls or manipulate them into weaponry. The party has observed that, through some binding process, Taic has gained the ability to transform into a skeletal dragon.

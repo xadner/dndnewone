@@ -1,0 +1,3 @@
+### Ronof Melehk, the Scornful
+
+Ronof Melehk is the formerly-human General of the Black Hand of Bane, and Bane's Chosen. He is a tall and imposing Blackguard Paladin and Aasimar, wearing brass-guilded blackened steel armor. Inspired by Bane himself, Ronof carries no weaponry besides a hefty two-shot flintlock pistol. The party has observed that he has the ability to control minds, though the exact method(s) are unknown.
